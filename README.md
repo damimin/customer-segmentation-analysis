@@ -95,6 +95,7 @@ Revenue contribution by RFM segment.
 Geographic customer distribution and gross sales.
 
 Phase 4 — Power BI Dashboard
+(screenshots/ customer_segmentation_dashboard.png)
 
 Developed a dashboard to communicate customer behaviour and segment performance through KPI cards and visual comparisons.
 
