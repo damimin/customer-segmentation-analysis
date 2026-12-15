@@ -28,7 +28,7 @@ What actions could the business consider based on customer behaviour?
 
 3. Dataset
 
-Source: UCI Online Retail Dataset
+Source:[UCI Online Retail Dataset](https://archive.ics.uci.edu/dataset/352/online+retail)
 
 The dataset contains retail transaction records from 1 December 2010 to 9 December 2011.
 
@@ -115,6 +115,7 @@ The average purchase frequency was 4.27 orders per customer.
 The United Kingdom accounted for approximately 82% of identified-customer gross sales.
 
 7. Power BI Dashboard
+   ![Customer Segmentation Dashboard](screenshots/customer_segmentation_dashboard.png)
 
 The dashboard includes:
 
