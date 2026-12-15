@@ -1,3 +1,4 @@
+
 SELECT
     customer_id,
     frequency AS purchase_invoices,
