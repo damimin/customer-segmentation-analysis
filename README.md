@@ -117,7 +117,7 @@ The average purchase frequency was 4.27 orders per customer.
 The United Kingdom accounted for approximately 82% of identified-customer gross sales.
 
 7. Power BI Dashboard
-  screenshots/ customer_segmentation_dashboard.png
+ ![Customer Segmentation Dashboard](screenshots/customer_segmentation_dashboard.png)
 
 The dashboard includes:
 
