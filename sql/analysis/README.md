@@ -26,23 +26,23 @@ Geographic performance: How are customers and gross sales distributed across cou
 
 SQL Files:
 
-                File                                                                            Purpose
+                File                                                 Purpose
 
-Add purchase frequency and spending analysis.sql                        Examines customer spending across purchase-frequency groups.
+Add purchase frequency and spending analysis.sql -  Examines customer spending across purchase-frequency groups.
 
-Add top 10 highest-spending customer analysis.sql                       Identifies the ten highest-spending customers.
+Add top 10 highest-spending customer analysis.sql - Identifies the ten highest-spending customers.
 
-Repeat-purchase customers.sql                                           Identifies customers with more than one purchase.
+Repeat-purchase customers.sql - Identifies customers with more than one purchase.
 
-repeat_customer_revenue.sql                                             Calculates historical revenue associated with repeat customers.
+repeat_customer_revenue.sql - Calculates historical revenue associated with repeat customers.
 
-top_20_high_value_inactive_customers.sql                                Identifies high-value customers within the inactive/At Risk group.
+top_20_high_value_inactive_customers.sql - Identifies high-value customers within the inactive/At Risk group.
 
-at_risk_upper_quartile_analysis.sql                                     Quantifies the upper-quartile monetary-value cohort within the At Risk segment.
+at_risk_upper_quartile_analysis.sql - Quantifies the upper-quartile monetary-value cohort within the At Risk segment.
 
-segment_revenue_contribution.sql                                        Summarises revenue contribution by RFM segment.
+segment_revenue_contribution.sql - Summarises revenue contribution by RFM segment.
 
-country level revenue analysis.sql                                      Analyses customer counts, gross sales, and gross sales per customer by country.
+country level revenue analysis.sql - Analyses customer counts, gross sales, and gross sales per customer by country.
 
 Data and Methodology:
 
