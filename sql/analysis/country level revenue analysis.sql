@@ -1,3 +1,6 @@
+-- Purpose: Analyse country-level customer counts,
+-- gross sales and average gross sales per customer.
+-- Dataset: Cleaned Online Retail transactions.
 SELECT
     country,
     COUNT(DISTINCT customer_id) AS customer_count,
